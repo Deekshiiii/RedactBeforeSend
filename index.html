@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RedactBeforeSend - Protect Your Privacy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>🔐 RedactBeforeSend</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#demo">Live Demo</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Your Privacy,<br>
+        Before Every Prompt.</h1>
+
+        <p>
+            Protect your sensitive information before sharing
+            messages with AI chatbots. Detect, hide and restore
+            private information with ease.
+        </p>
+
+        <a href="#demo" class="btn">Try Live Demo</a>
+
+    </div>
+
+</section>
+
+<section class="features" id="features">
+
+    <h2>Powerful Privacy Features</h2>
+
+    <div class="feature-container">
+
+        <div class="card">
+            <h3>📧 Email Detection</h3>
+            <p>Automatically detects and hides email addresses.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Phone Detection</h3>
+            <p>Protects personal phone numbers.</p>
+        </div>
+
+        <div class="card">
+            <h3>👤 Name Detection</h3>
+            <p>Helps identify and protect personal names.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Privacy Protection</h3>
+            <p>Replaces sensitive information with placeholders.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Automatic Redaction</h3>
+            <p>Quickly processes text to hide private information.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔄 Smart Restoration</h3>
+            <p>Demonstrates how original information can be restored.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="how" id="how">
+
+    <h2>How It Works</h2>
+
+    <div class="steps">
+
+        <div>
+            <h3>01. Detect</h3>
+            <p>Identify sensitive information in your message.</p>
+        </div>
+
+        <div>
+            <h3>02. Redact</h3>
+            <p>Replace personal information with placeholders.</p>
+        </div>
+
+        <div>
+            <h3>03. Restore</h3>
+            <p>Restore original values using the private mapping.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="demo" id="demo">
+
+    <h2>Try Our Live Redaction Demo</h2>
+
+    <p>Enter text containing an email or phone number.</p>
+
+    <textarea id="inputText"
+    placeholder="Example: My email is student@gmail.com and my phone number is 9876543210"></textarea>
+
+    <button onclick="redactText()">Protect My Data</button>
+
+    <button onclick="restoreText()">Restore Original</button>
+
+    <h3>Protected Output</h3>
+
+    <textarea id="outputText" readonly></textarea>
+
+    <h3 id="privacyScore">Privacy Score: Not calculated</h3>
+
+</section>
+
+<footer>
+
+    <h3>RedactBeforeSend 🔐</h3>
+
+    <p>Protect your privacy before interacting with AI.</p>
+
+    <p>© 2026 RedactBeforeSend. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
